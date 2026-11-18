@@ -12,9 +12,9 @@ The project is targeted towards designing a CS amplifier using a PMOS as a load 
 | **Bias Current Source**  | $I_{bias}$  | 10                 | µA   |
 | **Power Budget**         | $P_{dc}$    | $\le$ 1            | mW   |
 | **Technology Node**      | $L_{min}$   | 0.5                | µm   |
-| **Voltage Gain**         | $A_v$       | **$\ge$**25        | V/V  |
+| **Voltage Gain**         | $A_v$       | **$\ge$** 25       | V/V  |
 | **Output Swing**         | $V_{swing}$ | 1.5                | V    |
-| **Unity Gain Bandwidth** | $B_W$       | **$\ge$**100       | MHz  |
+| **Unity Gain Bandwidth** | $B_W$       | **$\ge$** 100      | MHz  |
 | **Load Resistance**      | $R_L$       | 1                  | MΩ   |
 | **Load Capacitance**     | $C_L$       | 1                  | pF   |
 
@@ -46,7 +46,7 @@ The project is targeted towards designing a CS amplifier using a PMOS as a load 
 
 ![Transient Analysis](Attachments/TransientResponse.png)
 
-![[TransientResponse3.png]]
+![TransientResponse3](Attachments/TransientResponse3.png)
 Output voltage variation at the output operating point when input signal is varied.
 
 Note: Input voltage is varied from 10 mV to 20 mV in steps of 1 mV.
