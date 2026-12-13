@@ -1,6 +1,6 @@
 10/12/2026
 
-![[Iteration1DC.png]]
+![Iteration1DC](../Attachments/Iteration1DC.png)
 
 - Gain was around 8.9 and Gain Product Bandwidth was around 527.859 MHz which is extremely high, regardless the requirement was satisfied. 
 - But the power budget was crossed and it was attributed to the error in the current mirror. Mismatch in the current mirror should be reduced. Longer channel lengths can reduce this mismatch.
