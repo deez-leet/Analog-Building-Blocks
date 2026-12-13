@@ -39,9 +39,11 @@ The project is targeted towards designing a CS amplifier using a PMOS as a load 
 ![DC Analysis](Attachments/BiasParameters1.png)
 
 ![DC Analysis](Attachments/BiasParameters2.png)
+
 Input NMOS Bias Parameters
 
 ![DC Analysis](Attachments/BiasParameters3.png)
+
 PMOS Load Bias Parameters
 ### 3. AC Analysis (Bode Plot)
 
